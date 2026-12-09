@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/cockroachdb/codex-plugin/compare/v0.1.3...v0.1.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* check executable SQL tokens in the safety hook ([#7](https://github.com/cockroachdb/codex-plugin/issues/7)) ([42ad2e5](https://github.com/cockroachdb/codex-plugin/commit/42ad2e5a469e30b26471a476ae3b789ae1a1ea0b))
+
 ## [0.1.3](https://github.com/cockroachdb/codex-plugin/compare/v0.1.2...v0.1.3) (2026-10-09)
 
 
